@@ -29,6 +29,8 @@
 
 ## 링크
 
+<img src="about-me-qr.png" alt="이 페이지 QR 코드" width="180"/>
+
 - GitHub: [@msbaek](https://github.com/msbaek)
 - LinkedIn: [myeongseok-baek](https://www.linkedin.com/in/myeongseok-baek-b9b1591b)
 - Brunch: [@cleancode](https://brunch.co.kr/@cleancode)
