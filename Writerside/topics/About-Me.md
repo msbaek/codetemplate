@@ -32,8 +32,6 @@ AI가 작성하는 코드를 라인 단위로 리뷰하면 사람이 병목이 �
 - [인프런: 클린코더스 - 실전 객체지향 프로그래밍과 TDD 마스터클래스](https://www.inflearn.com/course/클린코더스-실전객체지향-tdd-마스터클래스)
 - [패스트캠퍼스: INNER CIRCLE - Java/Spring 기반 리팩토링 Co-Learning](https://fastcampus.co.kr/dev_innercircle_bms)
 - 강연: [올리브영 2026.06 - AI가 코드를 찍어내는 딸깍의 시대, 개발자의 핵심 역량은?](https://www.slideshare.net/slideshow/2026-06/288218265)
-- 강연: [카카오 보험 2025.10 - AI 시대 개발자의 미래](https://www.slideshare.net/slideshow/ai-f85e/288904275)
-- 강연: [INFCON 2023 - 지속 가능한 소프트웨어 개발을 위한 경험과 통찰](https://www.inflearn.com/conf/infcon-2023/session-detail/?id=753)
 
 ## 링크
 
