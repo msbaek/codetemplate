@@ -28,10 +28,10 @@ AI가 작성하는 코드를 라인 단위로 리뷰하면 사람이 병목이 �
 
 ## 공개 활동
 
-- [msbaek-tdd](https://github.com/msbaek/msbaek-claude-plugins): Kent Beck의 TDD 절차와 Gherkin 인수 테스트·뮤테이션 테스트 기반 행위 검증을 Claude Code 워크플로우로 구현한 플러그인 ([워크플로우 지도](https://msbaek.github.io/talk-visuals/msbaek-tdd-workflow/))
-- [인프런: 클린코더스 - 실전 객체지향 프로그래밍과 TDD 마스터클래스](https://www.inflearn.com/course/클린코더스-실전객체지향-tdd-마스터클래스)
-- [패스트캠퍼스: INNER CIRCLE - Java/Spring 기반 리팩토링 Co-Learning](https://fastcampus.co.kr/dev_innercircle_bms)
 - 강연: [올리브영 2026.06 - AI가 코드를 찍어내는 딸깍의 시대, 개발자의 핵심 역량은?](https://www.slideshare.net/slideshow/2026-06/288218265)
+- [msbaek-tdd](https://github.com/msbaek/msbaek-claude-plugins): Kent Beck의 TDD 절차와 Gherkin 인수 테스트·뮤테이션 테스트 기반 행위 검증을 Claude Code 워크플로우로 구현한 플러그인 ([워크플로우 지도](https://msbaek.github.io/talk-visuals/msbaek-tdd-workflow/))
+- [패스트캠퍼스: INNER CIRCLE - Java/Spring 기반 리팩토링 Co-Learning](https://fastcampus.co.kr/dev_innercircle_bms)
+- [인프런: 클린코더스 - 실전 객체지향 프로그래밍과 TDD 마스터클래스](https://www.inflearn.com/course/클린코더스-실전객체지향-tdd-마스터클래스)
 
 ## 링크
 
