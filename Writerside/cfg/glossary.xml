@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE terms SYSTEM "https://resources.jetbrains.com/writerside/1.0/glossary.dtd">
 <terms>
-    <term name="Agentic Development">AI 에이전트가 개발자의 목표를 달성하기 위해 스스로 계획을 세우고, 코드를 작성·실행·테스트·디버깅하는 전 과정을 자율적으로 반복 수행하는 소프트웨어 개발 방식</term>
+    <term name="Agentic Development">AI 에이전트가 개발자의 목표를 달성하기 위해 스스로 계획을 세우고, 코드를 작성·실행·테스트·디버깅하는 전 과정을 자율적으로 반복 수행하는 소프트웨어 개발 방식. msbaek-tdd에서는 코드를 라인 단위로 리뷰하는 대신 Gherkin 시나리오(인수 테스트)로 행위를 검증</term>
 </terms>

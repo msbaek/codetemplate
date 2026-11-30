@@ -6,7 +6,9 @@
                  name="TDD and Refactoring"
                  start-page="Default-topic.md">
 
-    <toc-element topic="About-Me.md"/>
+    <toc-element topic="About-Me.md">
+        <toc-element topic="Agentic-Development.md"/>
+    </toc-element>
     <toc-element topic="Default-topic.md"/>
     <toc-element topic="Architectures.md">
         <toc-element topic="Vertical-Slice-Architecture.md"/>

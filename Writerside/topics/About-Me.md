@@ -22,6 +22,10 @@
 
 지속 가능한 서비스 개발 · <tooltip term="Agentic Development">Agentic Development</tooltip> · TDD · 레거시 점진 전환(Strangler)
 
+## Agentic Development에 대한 생각
+
+AI가 작성하는 코드를 라인 단위로 리뷰하면 사람이 병목이 됩니다. 그래서 Gherkin 시나리오로 행위를 검증하고 코드 리뷰는 최소화합니다. 다만 AI는 좋은 것이든 나쁜 것이든 모두 증폭하므로, 지속 가능한 제품을 만드는 엔지니어링 역량은 더 중요해졌습니다. → [자세히 보기](Agentic-Development.md)
+
 ## 공개 활동
 
 - [msbaek-tdd](https://github.com/msbaek/msbaek-claude-plugins): Kent Beck의 TDD 절차와 Gherkin 인수 테스트·뮤테이션 테스트 기반 행위 검증을 Claude Code 워크플로우로 구현한 플러그인 ([워크플로우 지도](https://msbaek.github.io/talk-visuals/msbaek-tdd-workflow/))
